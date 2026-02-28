@@ -1,0 +1,242 @@
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Miku Figures</title>
+  <script type="module" crossorigin src="./assets/main-BP0alenl.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/style-gTS4bxdS.css">
+</head>
+
+<body>
+  <div class="site-shell">
+    <div id="top"></div>
+
+    <!-- HEADER -->
+    <header class="site-header">
+      <nav class="nav">
+        <a class="brand" href="index.html">MIKU FIGURES</a>
+
+        <div class="nav-links">
+          <a class="nav-link" href="#about" data-section="about">About Us</a>
+          <a class="nav-link" href="#model" data-section="model">Preview</a>
+          <a class="nav-link" href="#reviews" data-section="reviews">Reviews</a>
+
+          <a class="nav-link" href="#view1" data-section="view1">Close-Up</a>
+          <a class="nav-link" href="#view2" data-section="view2">Back</a>
+          <a class="nav-link" href="#view3" data-section="view3">Front</a>
+
+          <a class="nav-link" href="#others" data-section="others">Others</a>
+          <a class="pill" href="pre-order.html">BUY NOW</a>
+        </div>
+      </nav>
+    </header>
+
+    <a class="back-to-top" href="#top" aria-label="Back to top">↑</a>
+
+    <!-- WebGi Canvas -->
+    <div id="web-canvas-container" aria-hidden="true">
+      <canvas id="web-canvas"></canvas>
+    </div>
+
+    <main class="page">
+
+      <!-- SECTION 1 -->
+      <section class="section hero" id="hero" data-observe="hero">
+        <video class="hero-bg-video" autoplay muted loop playsinline>
+          <source src="./assets/hatsune-miku-theme-moewalls-com.mp4" type="video/mp4" />
+        </video>
+
+        <div class="hero-content">
+          <h1 class="hero-title">HATSUNE MIKU</h1>
+          <h2 class="hero-subtitle">VERSION 3</h2>
+          <a class="cta" href="pre-order.html">BUY NOW</a>
+        </div>
+      </section>
+
+      <!-- SECTION 2 -->
+       <section class="section" id="about" data-observe="about">
+          <div class="about-split">
+
+            <div class="card wide about-card">
+              <h2 class="card-title">ABOUT US</h2>
+              <h3 class="about-subtitle">Hatsune Miku figures</h3>
+              <p class="body about-body">
+                Hatsune Miku figures represent a refined blend of contemporary pop culture,
+                craftsmanship, and design innovation. Produced by leading manufacturers,
+                these collectibles capture Miku’s evolving aesthetic through precise sculpting,
+                vibrant color application, and high-quality materials. Beyond their visual appeal,
+                they reflect her global cultural impact as a virtual performer and creative platform,
+                 making them sought after display pieces for collectors and fans alike. Whether limited 
+                 editions or widely released models, they are valued not only as merchandise but as 
+                 artistic interpretations that celebrate digital creativity and modern fandom.
+              </p>
+            </div>
+
+            <!-- IMAGE FRAME -->
+            <div class="mini-figure viewer-frame about-image">
+              <img src="./assets/section2-miku.png"
+                  alt="Chibi Hatsune Miku Figure"
+                  class="about-img" />
+            </div>
+
+          </div>
+        </section>
+
+      <!-- SECTION 3 -->
+      <section class="section" id="model" data-observe="model">
+        <h2 class="section-title preview-title">PREVIEW</h2>
+        <div class="card panel">
+          <div class="panel-placeholder">
+            <!-- Config Canvas -->
+            <div id="web-canvas-config-container" style="width:100%; height:100%; position:relative;">
+              <canvas id="web-canvas-config" style="width:100%; height:100%; display:block;"></canvas>
+            </div>
+
+            <div class="customizer-container offset">
+              <ul class="color-options">
+                <li class="button-colors white"></li>
+                <li class="button-colors cyan"></li>
+                <li class="button-colors green"></li>
+                <li class="button-colors turquoise"></li>
+              </ul>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 4 -->
+      <section class="section" id="reviews" data-observe="reviews">
+        <h2 class="section-title reviews-title">REVIEWS</h2>
+        <div class="grid3">
+          <div class="card small">
+            <div class="thumb">
+              <img class="reviews-img" src="./assets/Review 1 Image.jpg" alt="Hatsune Miku: Happy 16th Birthday Ver." />
+            </div>
+            <p class="body">
+              "Hatsune Miku figures are beautifully detailed with vibrant colors and instantly
+              add charm to any display."
+            </p>
+          </div>
+
+          <div class="card small">
+            <div class="thumb">
+              <img class="reviews-img" src="./assets/Review 2 Image.jpg" alt="Racing Miku: 2023 Ver." />
+            </div>
+            <p class="body">
+              "The sculpt feels lively and cute, making this Hatsune Miku figure a joy to look at
+              from every angle."
+            </p>
+          </div>
+
+          <div class="card small">
+            <div class="thumb">
+              <img class="reviews-img" src="./assets/Review 3 Image.jpg" alt="Hatsune Miku 15th Anniversary Ver." />
+            </div>
+            <p class="body">
+              "With its clean paintwork and adorable design, this Hatsune Miku figure is perfect
+              for both collectors and casual fans."
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 5 -->
+      <section class="section model-section" id="view1" data-observe="view1">
+        <h2 class="view-title">CLOSE-UP</h2>
+        <div class="mini-block">
+          <div class="mini-figure viewer-frame"></div>
+          <p class="mini-text">
+            A close-up reveals finely sculpted facial features, vibrant eyes, detailed headset,
+            and precise paint application that bring her energetic charm to life.
+          </p>
+        </div>
+      </section>
+
+      <!-- SECTION 6 -->
+      <section class="section model-section" id="view2" data-observe="view2">
+        <h2 class="view-title">BACK</h2>
+        <div class="mini-block">
+          <div class="mini-figure viewer-frame"></div>
+          <p class="mini-text">
+            From the back, her long flowing twin-tails and sculpted skirt panels create a dynamic sense
+            of motion, highlighting the intricate paintwork and sleek silhouette.
+          </p>
+        </div>
+      </section>
+
+      <!-- SECTION 7 -->
+      <section class="section model-section" id="view3" data-observe="view3">
+        <h2 class="view-title">FRONT</h2>
+        <div class="mini-block">
+          <div class="mini-figure viewer-frame"></div>
+          <p class="mini-text">
+            The front view showcases her bright aqua twin-tails, confident stage pose, and signature sleeveless outfit
+            with tie and pleated skirt in stunning detail.
+          </p>
+        </div>
+      </section>
+
+      <!-- SECTION 8 -->
+      <section class="section" id="others" data-observe="others">
+        <h2 class="section-title">OTHER PRODUCTS</h2>
+        <p class="section-subtitle">Check out other Miku products!</p>
+
+        <div class="product-row">
+
+          <a class="product-card"
+             href="https://www.goodsmile.com/en/product/1033/Miku+Hatsune+Append"
+             target="_blank"
+             rel="noopener noreferrer">
+            <img class="product-img" src="./assets/product-1.png" alt="Miku Hatsune Append" />
+          </a>
+
+          <a class="product-card"
+             href="https://www.goodsmile.com/en/product/1136474/Nendoroid+Hatsune+Miku+Shuttered+SEKAI+Ver."
+             target="_blank"
+             rel="noopener noreferrer">
+            <img class="product-img" src="./assets/product-2.webp" alt="Nendoroid Hatsune Miku Shuttered SEKAI Ver." />
+          </a>
+
+          <a class="product-card"
+             href="https://www.goodsmile.com/en/product/8395/figma+Snow+Miku+Glowing+Snow+Ver."
+             target="_blank"
+             rel="noopener noreferrer">
+            <img class="product-img" src="./assets/product-3.webp" alt="figma Snow Miku Glowing Snow Ver." />
+          </a>
+
+          <a class="product-card"
+             href="https://www.goodsmile.com/en/product/2664/Hatsune+Miku+V3"
+             target="_blank"
+             rel="noopener noreferrer">
+            <img class="product-img" src="./assets/product-4.webp" alt="Hatsune Miku V3" />
+          </a>
+
+        </div>
+      </section>
+
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-left">MIKU FIGURES</div>
+      <div class="footer-mid">
+        <a href="#">Copyright</a>
+        <a href="#">Legal</a>
+        <a href="#">Privacy</a>
+      </div>
+      <div class="footer-right">
+        <a href="https://www.instagram.com/cfm_mikustagram/" target="_blank">Contact Us</a>
+      </div>
+    </footer>
+
+
+  <script>
+    const btt = document.querySelector('.back-to-top');
+    window.addEventListener('scroll', () => {
+      const y = window.scrollY || document.documentElement.scrollTop;
+      btt.classList.toggle('show', y > 200);
+    }, { passive: true });
+  </script>
+  </div>
+</body>
+</html>

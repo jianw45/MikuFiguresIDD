@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pre-Order</title>
+
+    <link rel="stylesheet" crossorigin href="./assets/page2-Bx9bdgPT.css">
+    <link rel="stylesheet" crossorigin href="./assets/style-gTS4bxdS.css">
+  </head>
+
+  <body>
+    <div id="top"></div>
+
+    <header class="site-header">
+      <nav class="nav">
+        <a class="brand" href="index.html">MIKU FIGURES</a>
+
+        <div class="nav-links">
+          <a class="nav-link" href="index.html">Back to Main Page</a>
+          <a class="pill" href="https://example.com" target="_blank" rel="noopener noreferrer">BUY NOW</a>
+        </div>
+      </nav>
+    </header>
+
+    <main class="page preorder-page">
+      <section class="section" id="preorder">
+        <div class="preorder-wrap">
+          <!-- Left: product image slider -->
+          <div class="preorder-media">
+            <div class="slider-wrap">
+
+              <!-- Prev arrow -->
+              <button class="slider-arrow prev" id="slider-prev" aria-label="Previous">&#8249;</button>
+
+              <!-- Slide track -->
+              <div class="slider-viewport">
+                <div class="slider-track" id="slider-track">
+                  <img class="slide-img" src="./assets/White.jpg"     alt="Hatsune Miku V3 - White"     data-index="0" />
+                  <img class="slide-img" src="./assets/Cyan.jpg"      alt="Hatsune Miku V3 - Cyan"      data-index="1" />
+                  <img class="slide-img" src="./assets/Green.jpg"     alt="Hatsune Miku V3 - Green"     data-index="2" />
+                  <img class="slide-img" src="./assets/Turquoise.jpg" alt="Hatsune Miku V3 - Turquoise" data-index="3" />
+                </div>
+              </div>
+
+              <!-- Next arrow -->
+              <button class="slider-arrow next" id="slider-next" aria-label="Next">&#8250;</button>
+
+              <!-- Dot indicators -->
+              <div class="slider-dots" id="slider-dots">
+                <button class="slider-dot" data-index="0" aria-label="White"></button>
+                <button class="slider-dot" data-index="1" aria-label="Cyan"></button>
+                <button class="slider-dot" data-index="2" aria-label="Green"></button>
+                <button class="slider-dot" data-index="3" aria-label="Turquoise"></button>
+              </div>
+
+            </div>
+          </div>
+
+          <!-- Right: details -->
+          <div class="preorder-details">
+            <h2 class="preorder-title">HATSUNE MIKU V3</h2>
+            <p class="preorder-subtitle">PRODUCT SPECIFICATIONS</p>
+
+            <ul class="preorder-specs">
+              <li>Scale: 1/7</li>
+              <li>Material: PVC &amp; ABS</li>
+              <li>Height: Approx. 24–25 cm (including base)</li>
+              <li>Base: Display base included</li>
+              <li>Packaging: Window box packaging</li>
+            </ul>
+
+            <!-- ✅ Colour buttons -->
+            <div class="color-options" aria-label="Colour options">
+              <button class="color-btn is-white"      type="button" data-index="0">White</button>
+              <button class="color-btn is-cyan active" type="button" data-index="1">Cyan</button>
+              <button class="color-btn is-green"      type="button" data-index="2">Green</button>
+              <button class="color-btn is-turquoise"  type="button" data-index="3">Turquoise</button>
+            </div>
+
+            <div class="preorder-price">$167.40</div>
+
+            <a
+              class="preorder-btn"
+              href="https://example.com"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Pre Order
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-left">MIKU FIGURES</div>
+      <div class="footer-mid">
+        <a href="#">Copyright</a>
+        <a href="#">Legal</a>
+        <a href="#">Privacy</a>
+      </div>
+      <div class="footer-right">
+        <a href="#">Contact Us</a>
+        <span class="social-dots" aria-hidden="true">● ● ● ●</span>
+      </div>
+    </footer>
+    <!-- Dissolve overlay -->
+    <div id="fade-overlay" style="
+      position: fixed;
+      inset: 0;
+      background: #fff;
+      opacity: 1;
+      pointer-events: none;
+      transition: opacity 600ms ease;
+      z-index: 99999;
+    "></div>
+    <script>
+      // Fade in on page load
+      window.addEventListener('load', () => {
+        setTimeout(() => { document.getElementById('fade-overlay').style.opacity = '0'; }, 50);
+      });
+
+      // Fade out back to index
+      document.querySelectorAll('a[href="index.html"]').forEach(link => {
+        link.addEventListener('click', (e) => {
+          e.preventDefault();
+          const overlay = document.getElementById('fade-overlay');
+          overlay.style.pointerEvents = 'all';
+          overlay.style.opacity = '1';
+          setTimeout(() => { window.location.href = 'index.html'; }, 600);
+        });
+      });
+
+      const track    = document.getElementById("slider-track");
+      const dots     = document.querySelectorAll(".slider-dot");
+      const colorBtns = document.querySelectorAll(".color-options .color-btn");
+      const prevBtn  = document.getElementById("slider-prev");
+      const nextBtn  = document.getElementById("slider-next");
+      const total    = 4;
+      let current    = 1; // start on Cyan (index 1)
+
+      function goTo(index) {
+        current = (index + total) % total;
+
+        // Slide the track
+        track.style.transform = `translateX(-${current * 100}%)`;
+
+        // Sync dots
+        dots.forEach((d) => d.classList.toggle("active", +d.dataset.index === current));
+
+        // Sync color buttons
+        colorBtns.forEach((b) => b.classList.toggle("active", +b.dataset.index === current));
+      }
+
+      // Arrow buttons
+      prevBtn.addEventListener("click", () => goTo(current - 1));
+      nextBtn.addEventListener("click", () => goTo(current + 1));
+
+      // Dot clicks
+      dots.forEach((d) => d.addEventListener("click", () => goTo(+d.dataset.index)));
+
+      // Color button clicks
+      colorBtns.forEach((b) => b.addEventListener("click", () => goTo(+b.dataset.index)));
+
+      // Touch/swipe support
+      let touchStartX = 0;
+      track.addEventListener("touchstart", (e) => { touchStartX = e.touches[0].clientX; }, { passive: true });
+      track.addEventListener("touchend",   (e) => {
+        const diff = touchStartX - e.changedTouches[0].clientX;
+        if (Math.abs(diff) > 40) goTo(diff > 0 ? current + 1 : current - 1);
+      });
+
+      // Init at Cyan
+      goTo(1);
+    </script>
+  </body>
+</html>
